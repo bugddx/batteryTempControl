@@ -1,0 +1,7 @@
+id=batterytempcontrol
+name=Battery Temp Control
+version=1.0
+versionCode=1
+author=bugddx
+description=Stops charging when battery temp exceeds threshold
+
