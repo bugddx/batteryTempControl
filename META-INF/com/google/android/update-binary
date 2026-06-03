@@ -1,0 +1,22 @@
+#!/system/bin/sh
+
+OUTFD=$2
+
+# Prompt user
+echo -e "ui_print Enter threshold (tenths of °C):" > /proc/self/fd/$OUTFD
+
+# Read input from user
+read THRESHOLD
+
+# Default if empty
+[ -z "$THRESHOLD" ] && THRESHOLD=420
+
+# Write config file
+mkdir -p /data/adb/modules/batterytempcontrol
+cat <<EOF > /data/adb/modules/batterytempcontrol/config.txt
+THRESHOLD=$THRESHOLD
+INTERVAL=30
+EOF
+
+exit 0
+

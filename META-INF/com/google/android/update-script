@@ -1,0 +1,3 @@
+ui_print("Installing Battery Temp Control Module...")
+ui_print("Please enter your desired threshold in tenths of °C (e.g., 420 = 42.0°C)")
+
